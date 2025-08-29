@@ -1,0 +1,8 @@
+bfh:
+  name: "Ashutosh Dash"
+  regNo: "22BCE0930"
+  email: "ashutosh.dash2022a@vitstudent.ac.in"
+
+logging:
+  level:
+    root: INFO
